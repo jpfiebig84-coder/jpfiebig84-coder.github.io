@@ -21,11 +21,18 @@
 <section>
 <h2>🚕 Taxi Preisfinder</h2>
 <p>Meine App rund ums Taxi – Preise finden und vergleichen. Aktuelle Version: 4.0 (läuft ab Android 7). Noch nicht im Google Play Store.</p>
-<p><a class="knopf" href="https://drive.google.com/file/d/1YpPOWV9xaqBaseNi1gIBJAsXq6BuVDD4/view?usp=drivesdk">APK herunterladen (Version 4.0)</a></p>
+<p><a class="knopf" id="dl-btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1YpPOWV9xaqBaseNi1gIBJAsXq6BuVDD4/view?usp=drivesdk">APK herunterladen (Version 4.0)</a></p>
+<p class="klein">📥 Downloads bisher: <span id="dl-count">–</span></p>
 <p class="klein">Hinweis: Der Download ist öffentlich – wer den Link hat, kann die App-Datei laden. Beim Installieren zeigt Android den üblichen Hinweis zu Apps aus unbekannten Quellen.</p>
 <p><a href="apps.html">← Zurück zur App-Übersicht</a></p>
 </section>
 </main>
 <footer>© 2026 Jan Fiebig · Nürnberg</footer>
+<script>
+var NS='jpfiebig84-apps',KEY='taxi-preisfinder-apk';
+function zeige(v){document.getElementById('dl-count').textContent=v;}
+fetch('https://abacus.jasoncameron.dev/get/'+NS+'/'+KEY).then(function(r){return r.json();}).then(function(d){zeige(d.value);}).catch(function(){});
+document.getElementById('dl-btn').addEventListener('click',function(){fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/'+KEY).then(function(r){return r.json();}).then(function(d){zeige(d.value);}).catch(function(){});});
+</script>
 </body>
 </html>
