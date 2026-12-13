@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TankPreis Finder – Jan Fiebig</title>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header>
+<h1>TankPreis Finder</h1>
+<p>Meine Tanken-App – Download</p>
+<nav>
+<a href="index.html">Meine Apps</a>
+<a href="jan-kocht.html">JAN KOCHT</a>
+<a href="taxi-preisfinder.html">Taxi Preisfinder</a>
+<a class="aktiv" href="tankpreis-finder.html">TankPreis Finder</a>
+</nav>
+</header>
+<main>
+<section>
+<h2>⛽ TankPreis Finder</h2>
+<p>Meine App zum Tanken: die günstigsten Tankstellen in der Umgebung finden. Ort oder PLZ eingeben (Neumarkt i.d.OPf. ist voreingestellt), Umkreis von 5 bis 25 km wählen und den Kraftstoff – Super E5, Super E10 oder Diesel. Die Liste ist nach Preis sortiert und zeigt Name, Adresse, Entfernung und ob die Tankstelle gerade geöffnet hat; per Knopfdruck geht es zur Route in Google Maps. Die Preise kommen live von Tankerkönig, der Datenbank der Markttransparenzstelle für Kraftstoffe. Aktuelle Version: 1.0 (läuft ab Android 8). Noch nicht im Google Play Store.</p>
+<p><strong>Wichtig vor der ersten Nutzung:</strong> Für die echten Preise brauchst du einen kostenlosen persönlichen Schlüssel (API-Key) von Tankerkönig. So geht es: auf <a href="https://creativecommons.tankerkoenig.de/" target="_blank" rel="noopener">creativecommons.tankerkoenig.de</a> kostenlos registrieren, den Key kopieren und in der App über das Zahnrad oben rechts eintragen. Der Key bleibt nur auf deinem Handy gespeichert. Ohne Key zeigt die App statt der Preise diese Anleitung an.</p>
+<p><a class="knopf" id="dl-btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1prjBq3DMaHfi1fPGw_nRkRruVJQ-ctNl/view?usp=drivesdk">APK herunterladen (Version 1.0)</a></p>
+<p class="klein">📥 Downloads bisher: <span id="dl-count">–</span></p>
+<p class="klein">Hinweis: Der Download ist öffentlich – wer den Link hat, kann die App-Datei laden. Beim Installieren zeigt Android den üblichen Hinweis zu Apps aus unbekannten Quellen.</p>
+<p class="klein">Datenschutz zu dieser App: <a href="datenschutz-tankpreis-finder.html">Datenschutzerklärung zum TankPreis Finder</a></p>
+<p><a href="index.html">← Zurück zur App-Übersicht</a></p>
+</section>
+</main>
+<footer>© 2026 Jan Fiebig · Nürnberg</footer>
+<script>
+var NS='jpfiebig84-apps',KEY='tankpreis-finder-apk';
+function zeige(v){document.getElementById('dl-count').textContent=v;}
+fetch('https://abacus.jasoncameron.dev/get/'+NS+'/'+KEY).then(function(r){return r.json();}).then(function(d){zeige(d.value);}).catch(function(){});
+document.getElementById('dl-btn').addEventListener('click',function(){fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/'+KEY).then(function(r){return r.json();}).then(function(d){zeige(d.value);}).catch(function(){});});
+</script>
+</body>
+</html>

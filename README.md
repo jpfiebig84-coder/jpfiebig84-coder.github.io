@@ -1,5 +1,5 @@
-# Jan Fiebig – Persönliche Webseite
+# Jan Fiebig – Meine Apps
 
-Persönliche Webseite von Jan Fiebig aus Nürnberg: Privatleben, Reisen mit Zivka, Wanderungen mit GPX-Karten, meine Apps (u. a. JAN KOCHT) und die Datenschutzerklärung zur App JAN KOCHT.
+Webseite von Jan Fiebig aus Nürnberg mit seinen Android-Apps: JAN KOCHT, Taxi Preisfinder und TankPreis Finder – jede App mit eigener Seite, Download und Datenschutzerklärung.
 
 Live: https://jpfiebig84-coder.github.io/
