@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jan Fiebig – Wanderungen &amp; GPX-Karten</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>#karte{height:380px;border-radius:10px}</style>
+</head>
+<body>
+<header>
+<h1>Wanderungen &amp; GPX</h1>
+<p>Touren rund um Nürnberg, in der Fränkischen Schweiz, im Altmühltal und am Brombachsee</p>
+<nav>
+<a href="index.html">Start &amp; Privatleben</a>
+<a href="reisen.html">Reisen</a>
+<a class="aktiv" href="wanderungen.html">Wanderungen &amp; GPX</a>
+<a href="apps.html">Meine Apps</a>
+<a href="datenschutz-jan-kocht.html">Datenschutz</a>
+</nav>
+</header>
+<main>
+<section>
+<h2>So kommen deine Touren hierher</h2>
+<p>Du schickst mir einfach die GPX-Datei deiner Tour (z. B. Export aus Komoot) – ich lade sie hier hoch und baue daraus automatisch eine Karte mit Strecke, Kilometern und Höhenprofil. Besucher können die GPX-Datei dann auch herunterladen und selbst nachwandern.</p>
+<p class="klein">Hinweis: GPX-Dateien können Start-/Zielpunkte am Wohnort enthalten. Vor dem Hochladen prüfe ich die Strecke und kürze auf Wunsch den Anfang/das Ende weg.</p>
+</section>
+<section>
+<h2>Karte</h2>
+<div id="karte"></div>
+<p class="klein">Sobald die erste GPX-Tour da ist, erscheint hier ihre Strecke auf der Karte (OpenStreetMap).</p>
+</section>
+<section>
+<h2>Touren</h2>
+<div class="grid">
+<div class="card"><strong>Noch keine Tour online</strong><br><span class="klein">Die erste GPX-Datei genügt – der Rest geht automatisch.</span></div>
+</div>
+</section>
+</main>
+<footer>© Jan Fiebig, Nürnberg · Karte: © OpenStreetMap-Mitwirkende</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-gpx/2.1.2/gpx.min.js"></script>
+<script>
+var karte = L.map('karte').setView([49.45, 11.08], 9);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap-Mitwirkende'}).addTo(karte);
+// Neue Touren: je eine Zeile wie die folgende aktivieren, GPX-Datei in den Ordner gpx/ legen:
+// new L.GPX('gpx/meine-tour.gpx',{async:true}).addTo(karte);
+</script>
+</body>
+</html>
