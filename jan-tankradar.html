@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JAN TANKRADAR – Jan Fiebig</title>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header>
+<h1>JAN TANKRADAR</h1>
+<p>Meine Tanken-App – Video und Download</p>
+<nav>
+<a href="index.html">Meine Apps</a>
+<a href="jan-kocht.html">JAN KOCHT</a>
+<a href="taxi-preisfinder.html">Taxi Preisfinder</a>
+<a class="aktiv" href="jan-tankradar.html">JAN TANKRADAR</a>
+</nav>
+</header>
+<main>
+<section>
+<h2>⛽ JAN TANKRADAR</h2>
+<p>Mein GPS-Tankstellenradar: Die App zeigt dir die Tankstellen in deiner Umgebung live auf einem Radar – grün heißt günstig, gelb mittel, rot teuer. Du siehst sofort die günstigste geöffnete Tankstelle und die nächste in deiner Nähe. Dazu wählst du deinen Kraftstoff (Diesel, Super E5 oder Super E10) und stellst den Suchradius von 1 bis 20 Kilometer ein. Ein Tipp auf eine Tankstelle zeigt ihren Preisverlauf, auf der Karte stehen die Preise direkt an jeder Tankstelle, und der Preisalarm meldet dir Preisänderungen auch im Hintergrund – auf Wunsch mit eigenem Ton und Widget auf dem Startbildschirm. Die Preise sind echte gemeldete Preise der Markttransparenzstelle für Kraftstoffe (MTS-K) über tankerkoenig.de, keine Schätzwerte. Die App ist kostenlos und ohne Werbung. Aktuelle Version: 1.10.0 (läuft ab Android 8). Noch nicht im Google Play Store.</p>
+<p><a class="knopf knopf-rot" href="https://drive.google.com/file/d/18fESqIT2SWBESFwOlJYV5irNYFJUhbzU/view?usp=drivesdk">▶ Video ansehen: JAN TANKRADAR im Überblick (1:29 Min.)</a></p>
+<p class="klein">Das Vorstellungsvideo zur App – mit GPS-Radar, Kraftstoff- und Radiuswahl, Preisvergleich, Preisverlauf, Karte und Preisalarm.</p>
+<p><a class="knopf" id="dl-btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1IXgOKhM_nnITwZmKwid39WUSCJX9EliE/view?usp=drivesdk">APK herunterladen (Version 1.10.0)</a></p>
+<p class="klein">📥 Downloads bisher: <span id="dl-count">–</span></p>
+<p class="klein">Hinweis: Der Download ist öffentlich – wer den Link hat, kann die App-Datei laden. Beim Installieren zeigt Android den üblichen Hinweis zu Apps aus unbekannten Quellen.</p>
+<p class="klein">Datenschutz zu dieser App: <a href="datenschutz-jan-tankradar.html">Datenschutzerklärung zu JAN TANKRADAR</a></p>
+<p><a href="index.html">← Zurück zur App-Übersicht</a></p>
+</section>
+</main>
+<footer>© 2026 Jan Fiebig · Nürnberg</footer>
+<script>
+var NS='jpfiebig84-apps',KEY='jan-tankradar-apk';
+function zeige(v){document.getElementById('dl-count').textContent=v;}
+fetch('https://abacus.jasoncameron.dev/get/'+NS+'/'+KEY).then(function(r){return r.json();}).then(function(d){zeige(d.value);}).catch(function(){});
+document.getElementById('dl-btn').addEventListener('click',function(){fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/'+KEY).then(function(r){return r.json();}).then(function(d){zeige(d.value);}).catch(function(){});});
+</script>
+</body>
+</html>
