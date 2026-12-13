@@ -15,3 +15,9 @@ a{color:#1f6f4a}
 .knopf{display:inline-block;background:#1f6f4a;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none}
 footer{text-align:center;color:#666;padding:20px;font-size:.9rem}
 .klein{color:#666;font-size:.92rem}
+.feature{width:100%;border-radius:10px;margin-bottom:14px}
+.icon{width:72px;height:72px;border-radius:16px;vertical-align:middle;margin-right:12px}
+.galerie{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:12px}
+.galerie figure{margin:0;background:#f3efe7;border-radius:10px;padding:8px}
+.galerie img{width:100%;border-radius:6px;display:block}
+.galerie figcaption{font-size:.85rem;color:#555;text-align:center;padding-top:6px}
