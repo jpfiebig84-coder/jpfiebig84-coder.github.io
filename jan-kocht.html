@@ -9,7 +9,7 @@
 <body>
 <header>
 <h1>JAN KOCHT</h1>
-<p>Meine Koch-App – Video und Download</p>
+<p>Meine Koch-App – Video und Play-Store-Test</p>
 <nav>
 <a href="index.html">Meine Apps</a>
 <a class="aktiv" href="jan-kocht.html">JAN KOCHT</a>
@@ -20,12 +20,10 @@
 <main>
 <section>
 <h2>🍳 JAN KOCHT – meine Koch-App</h2>
-<p>519 Rezepte mit Fotos, Wochenplan, Koch-Reisepass mit Länderküchen, smarte Einkaufsliste und zu jedem Hauptgericht bis zu 5 passende Beilagen-Vorschläge („Dazu passt …“). Aktuelle Version: 2.12.0.</p>
+<p>519 Rezepte mit Fotos, Wochenplan, Koch-Reisepass mit Länderküchen, smarte Einkaufsliste und zu jedem Hauptgericht bis zu 5 passende Beilagen-Vorschläge („Dazu passt …“). Aktuelle Version: 2.12.1.</p>
 <p><a class="knopf knopf-rot" href="https://drive.google.com/file/d/1u4nMXD6GmOVbuwfDhAPzhKEgGaMS1d37/view?usp=drivesdk">▶ Video ansehen: JAN KOCHT im Überblick (1:37 Min.)</a></p>
 <p class="klein">Das Vorstellungsvideo zur App – mit Wochenplan, Rezepten, Koch-Reisepass und Einkaufsliste.</p>
-<p><a class="knopf" id="dl-btn" target="_blank" rel="noopener" href="https://drive.google.com/file/d/1WwYe0TkJuusaHlXs5x4MuvoFhuaeoCY_/view?usp=drivesdk">APK herunterladen (Version 2.12.0, ca. 49 MB)</a></p>
-<p class="klein">📥 Downloads bisher: <span id="dl-count">–</span></p>
-<p class="klein">Hinweis: JAN KOCHT läuft aktuell im geschlossenen Test bei Google Play – als Tester kannst du die App direkt über den Play Store installieren (Anmeldung unten). Alternativ lädst du die App hier als APK herunter; beim Installieren zeigt Android dann den üblichen Hinweis zu Apps aus unbekannten Quellen.</p>
+<p class="klein">Hinweis: JAN KOCHT läuft aktuell im geschlossenen Test bei Google Play – als Tester kannst du die App direkt über den Play Store installieren (Anmeldung unten).</p>
 <p class="klein">Datenschutz zu dieser App: <a href="datenschutz-jan-kocht.html">Datenschutzerklärung zu JAN KOCHT</a></p>
 <p><a href="index.html">← Zurück zur App-Übersicht</a></p>
 </section>
@@ -42,11 +40,5 @@
 </section>
 </main>
 <footer>© 2026 Jan Fiebig · Nürnberg</footer>
-<script>
-var NS='jpfiebig84-apps',KEY='jan-kocht-apk';
-function zeige(v){document.getElementById('dl-count').textContent=v;}
-fetch('https://abacus.jasoncameron.dev/get/'+NS+'/'+KEY).then(function(r){return r.json();}).then(function(d){zeige(d.value);}).catch(function(){});
-document.getElementById('dl-btn').addEventListener('click',function(){fetch('https://abacus.jasoncameron.dev/hit/'+NS+'/'+KEY).then(function(r){return r.json();}).then(function(d){zeige(d.value);}).catch(function(){});});
-</script>
 </body>
 </html>
