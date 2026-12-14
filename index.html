@@ -25,7 +25,7 @@
 <div class="grid">
 <div class="card">
 <h3>🍳 JAN KOCHT</h3>
-<p>Meine Koch-App mit 519 Rezepten, Wochenplan, Koch-Reisepass, Einkaufsliste und „Dazu passt …“-Empfehlungen. Version 2.12.0. Jetzt neu: Als Tester bei Google Play mitmachen – die anonyme Anmeldung findest du auf der App-Seite.</p>
+<p>Meine Koch-App mit 519 Rezepten, Wochenplan, Koch-Reisepass, Einkaufsliste und „Dazu passt …“-Empfehlungen. Version 2.12.1. Jetzt neu: Als Tester bei Google Play mitmachen – die anonyme Anmeldung findest du auf der App-Seite.</p>
 <p><a class="knopf" href="jan-kocht.html">Zur App-Seite: Video &amp; Download</a></p>
 </div>
 <div class="card">
@@ -41,6 +41,12 @@
 </div>
 </section>
 </main>
-<footer>© 2026 Jan Fiebig · Nürnberg</footer>
+<footer>© 2026 Jan Fiebig · Nürnberg<br><span style="font-size:0.85em;opacity:0.75">Besucher: <span id="besucherzahl">…</span></span></footer>
+<script>
+fetch('https://abacus.jasoncameron.dev/hit/jpfiebig84-apps/homepage-besuche')
+  .then(function(r){return r.json();})
+  .then(function(d){document.getElementById('besucherzahl').textContent = d.value;})
+  .catch(function(){document.getElementById('besucherzahl').textContent = '–';});
+</script>
 </body>
 </html>
