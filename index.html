@@ -43,10 +43,14 @@
 </main>
 <footer>© 2026 Jan Fiebig · Nürnberg<br><span style="font-size:0.85em;opacity:0.6"><span id="besucherzahl">…</span></span></footer>
 <script>
-fetch('https://abacus.jasoncameron.dev/hit/jpfiebig84-apps/homepage-besuche')
+var zaehlerEl = document.getElementById('besucherzahl');
+if (new URLSearchParams(location.search).has('intern')) { try { localStorage.setItem('hp-zaehler-aus', '1'); } catch(e) {} }
+var zaehlerAus = false;
+try { zaehlerAus = !!localStorage.getItem('hp-zaehler-aus'); } catch(e) {}
+fetch('https://abacus.jasoncameron.dev/' + (zaehlerAus ? 'get' : 'hit') + '/jpfiebig84-apps/homepage-aufrufe')
   .then(function(r){return r.json();})
-  .then(function(d){document.getElementById('besucherzahl').textContent = d.value;})
-  .catch(function(){document.getElementById('besucherzahl').textContent = '–';});
+  .then(function(d){zaehlerEl.textContent = (d && typeof d.value === 'number') ? d.value : '0';})
+  .catch(function(){zaehlerEl.textContent = '0';});
 </script>
 </body>
 </html>
